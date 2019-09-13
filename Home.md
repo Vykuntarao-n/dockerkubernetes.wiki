@@ -12,5 +12,10 @@ docker create hello-world
 docker start hello-world
 docker ps -a
 docker logs containerId
+
+docker stop containerId
+docker kill contaieerId
+
+docker exec -it <image id> <command>
 ```
 
