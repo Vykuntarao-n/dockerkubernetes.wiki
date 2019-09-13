@@ -19,5 +19,8 @@ docker kill contaieerId
 docker exec -it <image id> <command>
 
 docker exec -it <image id> sh
+
+CTL + D / CTL+C  to exits 
+
 ```
 
