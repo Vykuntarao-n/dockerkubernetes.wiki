@@ -12,14 +12,14 @@ $ sudo apt-get update
 
 
 2. Install packages to allow apt to use a repository over HTTPS:
-
+```
 $ sudo apt-get install \
     apt-transport-https \
     ca-certificates \
     curl \
     gnupg-agent \
     software-properties-common
-
+```
 
 3. Add Docker’s official GPG key:
 ```
