@@ -50,6 +50,43 @@ $ sudo add-apt-repository \
    stable"
 ```
 
+### INSTALL DOCKER ENGINE - COMMUNITY
+1. Update the apt package index.
+
+```
+$ sudo apt-get update
+```
+2. Install the latest version of Docker Engine - Community and containerd, or go to the next step to install a specific version:
+```
+$ sudo apt-get install docker-ce docker-ce-cli containerd.io
+```
+Got multiple Docker repositories?
+
+If you have multiple Docker repositories enabled, installing or updating without specifying a version in the apt-get install or apt-get update command always installs the highest possible version, which may not be appropriate for your stability needs.
+
+3. To install a specific version of Docker Engine - Community, list the available versions in the repo, then select and install:
+
+a. List the versions available in your repo:
+```
+$ apt-cache madison docker-ce
+
+  docker-ce | 5:18.09.1~3-0~ubuntu-xenial | https://download.docker.com/linux/ubuntu  xenial/stable amd64 Packages
+  docker-ce | 5:18.09.0~3-0~ubuntu-xenial | https://download.docker.com/linux/ubuntu  xenial/stable amd64 Packages
+  docker-ce | 18.06.1~ce~3-0~ubuntu       | https://download.docker.com/linux/ubuntu  xenial/stable amd64 Packages
+  docker-ce | 18.06.0~ce~3-0~ubuntu       | https://download.docker.com/linux/ubuntu  xenial/stable amd64 Packages
+  ...
+```
+b. Install a specific version using the version string from the second column, for example, 5:18.09.1~3-0~ubuntu-xenial.
+
+$ sudo apt-get install docker-ce=<VERSION_STRING> docker-ce-cli=<VERSION_STRING> containerd.io
+Verify that Docker Engine - Community is installed correctly by running the hello-world image.
+
+$ sudo docker run hello-world
+This command downloads a test image and runs it in a container. When the container runs, it prints an informational message and exits.
+
+Docker Engine - Community is installed and running. The docker group is created but no users are added to it. You need to use sudo to run Docker commands. Continue to Linux postinstall to allow non-privileged users to run Docker commands and for other optional configuration steps.
+
+
 # Docker commands
 
 ```
