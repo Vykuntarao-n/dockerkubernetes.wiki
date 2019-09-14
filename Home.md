@@ -8,8 +8,9 @@ Before you install Docker Engine - Community for the first time on a new host ma
 ### SET UP THE REPOSITORY
 1. Update the apt package index:
 
+```
 $ sudo apt-get update
-
+```
 
 2. Install packages to allow apt to use a repository over HTTPS:
 ```
