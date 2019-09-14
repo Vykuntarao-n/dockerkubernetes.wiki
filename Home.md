@@ -77,11 +77,13 @@ $ apt-cache madison docker-ce
   ...
 ```
 b. Install a specific version using the version string from the second column, for example, 5:18.09.1~3-0~ubuntu-xenial.
-
+```
 $ sudo apt-get install docker-ce=<VERSION_STRING> docker-ce-cli=<VERSION_STRING> containerd.io
+```
 Verify that Docker Engine - Community is installed correctly by running the hello-world image.
-
+```
 $ sudo docker run hello-world
+```
 This command downloads a test image and runs it in a container. When the container runs, it prints an informational message and exits.
 
 Docker Engine - Community is installed and running. The docker group is created but no users are added to it. You need to use sudo to run Docker commands. Continue to Linux postinstall to allow non-privileged users to run Docker commands and for other optional configuration steps.
